@@ -1,0 +1,31 @@
+OrderID,Date,Product,Category,Quantity,UnitPrice,City
+1031,2026-04-23,Keyboard,Accessories,1,1177.41,Karur
+1032,2026-04-19,Laptop,Electronics,5,52779.47,Karur
+1033,2026-04-05,Water Bottle,Lifestyle,5,463.19,Karur
+1034,2026-04-01,Keyboard,Accessories,,1180.22,Karur
+1035,2026-04-21,Desk Lamp,Furniture,3,1490.4,Chennai
+1036,2026-04-13,Office Chair,Furniture,3,7264.83,Coimbatore
+1037,2026-04-06,Desk Lamp,Furniture,4,1631.03,Karur
+1038,2026-04-25,Water Bottle,Lifestyle,4,465.12,Trichy
+1039,2026-04-13,Laptop,Electronics,1,54418.84,Chennai
+1040,2026-04-06,Desk Lamp,Furniture,2,1573.87,Trichy
+1041,2026-05-11,Mouse,Accessories,5,698.26,Trichy
+1042,2026-05-24,Laptop,Electronics,4,51075.41,Coimbatore
+1043,2026-05-18,Office Chair,Furniture,8,8037.86,Chennai
+1044,2026-05-10,Laptop,Electronics,6,55886.37,Coimbatore
+1045,2026-05-07,Mouse,Accessories,2,662.11,Coimbatore
+1046,2026-05-04,Notebook,Stationery,2,77.67,Madurai
+1047,2026-05-17,Headphones,Electronics,2,1836.45,Madurai
+1048,2026-05-13,Laptop,Electronics,8,51757.72,Trichy
+1049,2026-05-22,Water Bottle,Lifestyle,2,,Chennai
+1050,2026-05-27,Water Bottle,Lifestyle,1,431.79,Trichy
+1051,2026-06-13,Water Bottle,Lifestyle,7,446.83,Karur
+1052,2026-06-02,Water Bottle,Lifestyle,6,449.05,Chennai
+1053,2026-06-07,Desk Lamp,Furniture,3,1597.92,Trichy
+1054,2026-06-13,Desk Lamp,Furniture,5,1534.8,Madurai
+1055,2026-06-06,Office Chair,Furniture,7,7889.8,Chennai
+1056,2026-06-23,Notebook,Stationery,4,77.59,Madurai
+1057,2026-06-17,Keyboard,Accessories,2,1210.22,Chennai
+1058,2026-06-04,Office Chair,Furniture,7,7790.83,Madurai
+1059,2026-06-12,Keyboard,Accessories,7,1143.52,Coimbatore
+1060,2026-06-11,Mouse,Accessories,5,606.53,Chennai

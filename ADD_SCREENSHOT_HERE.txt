@@ -1,0 +1,1 @@
+After running python main.py, save a screenshot of the terminal report here as output.png.

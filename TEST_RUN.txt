@@ -1,0 +1,52 @@
+Automated local test: SUCCESS
+
+SALES DATA ANALYSIS USING PYTHON
+Loaded 2 CSV file(s).
+Rows before cleaning: 60
+Rows after cleaning : 60
+
+========== SALES ANALYSIS REPORT ==========
+Total orders       : 60
+Total sales        : Rs. 2,852,512.84
+Average order sale : Rs. 47,541.88
+
+Monthly Sales:
+Month
+2026-01     824396.12
+2026-02     116459.04
+2026-03     375973.92
+2026-04     364328.46
+2026-05    1029532.93
+2026-06     141822.37
+
+Top 5 Products:
+Product
+Laptop          2468289.66
+Office Chair     230570.33
+Desk Lamp         46903.26
+Keyboard          32295.21
+Water Bottle      26624.29
+
+Sales by City:
+City
+Coimbatore    977902.05
+Madurai       488651.61
+Trichy        451962.31
+Unknown       392977.97
+Karur         332428.84
+Chennai       208590.06
+===========================================
+
+Charts saved in: /mnt/data/Sales-Data-Analysis/outputs
+Analysis completed successfully!
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

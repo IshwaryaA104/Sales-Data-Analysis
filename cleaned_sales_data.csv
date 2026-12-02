@@ -1,0 +1,61 @@
+OrderID,Date,Product,Category,Quantity,UnitPrice,City,Sales
+1001,2026-01-16,Keyboard,Accessories,7.0,1236.44,Coimbatore,8655.08
+1002,2026-01-06,Mouse,Accessories,8.0,682.02,Trichy,5456.16
+1003,2026-01-14,Mouse,Accessories,1.0,599.47,Trichy,599.47
+1004,2026-01-08,Headphones,Electronics,3.0,1884.6,Karur,5653.799999999999
+1005,2026-01-20,Laptop,Electronics,7.0,56139.71,Unknown,392977.97
+1006,2026-01-16,Desk Lamp,Furniture,1.0,1716.93,Trichy,1716.93
+1007,2026-01-04,Headphones,Electronics,6.0,1662.69,Chennai,9976.14
+1008,2026-01-13,Laptop,Electronics,8.0,49180.34,Coimbatore,393442.72
+1009,2026-01-16,Desk Lamp,Furniture,3.0,1519.85,Chennai,4559.549999999999
+1010,2026-01-22,Mouse,Accessories,2.0,679.15,Karur,1358.3
+1011,2026-02-27,Headphones,Electronics,2.0,1817.32,Trichy,3634.64
+1012,2026-02-18,Water Bottle,Lifestyle,4.0,438.57,Karur,1754.28
+1013,2026-02-17,Water Bottle,Lifestyle,5.0,440.3,Madurai,2201.5
+1014,2026-02-09,Water Bottle,Lifestyle,6.0,485.63,Madurai,2913.7799999999997
+1015,2026-02-01,Laptop,Electronics,2.0,49162.41,Madurai,98324.82
+1016,2026-02-08,Desk Lamp,Furniture,2.0,1612.91,Trichy,3225.82
+1017,2026-02-21,Notebook,Stationery,2.0,75.91,Karur,151.82
+1018,2026-02-10,Unknown,Stationery,6.0,78.04,Trichy,468.24
+1019,2026-02-25,Mouse,Accessories,2.0,615.54,Karur,1231.08
+1020,2026-02-22,Water Bottle,Lifestyle,6.0,425.51,Chennai,2553.06
+1021,2026-03-24,Mouse,Accessories,7.0,693.45,Karur,4854.150000000001
+1022,2026-03-22,Laptop,Electronics,6.0,51924.39,Madurai,311546.33999999997
+1023,2026-03-15,Mouse,Accessories,4.0,614.88,Chennai,2459.52
+1024,2026-03-02,Water Bottle,Lifestyle,8.0,418.14,Coimbatore,3345.12
+1025,2026-03-06,Office Chair,Furniture,5.0,6941.71,Karur,34708.55
+1026,2026-03-05,Water Bottle,Lifestyle,2.0,476.67,Karur,953.34
+1027,2026-03-24,Desk Lamp,Furniture,1.0,1536.57,Trichy,1536.57
+1028,2026-03-26,Desk Lamp,Furniture,1.0,1715.92,Coimbatore,1715.92
+1029,2026-03-16,Keyboard,Accessories,6.0,1219.46,Madurai,7316.76
+1030,2026-03-09,Desk Lamp,Furniture,5.0,1507.53,Trichy,7537.65
+1031,2026-04-23,Keyboard,Accessories,1.0,1177.41,Karur,1177.41
+1032,2026-04-19,Laptop,Electronics,5.0,52779.47,Karur,263897.35
+1033,2026-04-05,Water Bottle,Lifestyle,5.0,463.19,Karur,2315.95
+1034,2026-04-01,Keyboard,Accessories,4.0,1180.22,Karur,4720.88
+1035,2026-04-21,Desk Lamp,Furniture,3.0,1490.4,Chennai,4471.200000000001
+1036,2026-04-13,Office Chair,Furniture,3.0,7264.83,Coimbatore,21794.489999999998
+1037,2026-04-06,Desk Lamp,Furniture,4.0,1631.03,Karur,6524.12
+1038,2026-04-25,Water Bottle,Lifestyle,4.0,465.12,Trichy,1860.48
+1039,2026-04-13,Laptop,Electronics,1.0,54418.84,Chennai,54418.84
+1040,2026-04-06,Desk Lamp,Furniture,2.0,1573.87,Trichy,3147.74
+1041,2026-05-11,Mouse,Accessories,5.0,698.26,Trichy,3491.3
+1042,2026-05-24,Laptop,Electronics,4.0,51075.41,Coimbatore,204301.64
+1043,2026-05-18,Office Chair,Furniture,8.0,8037.86,Chennai,64302.88
+1044,2026-05-10,Laptop,Electronics,6.0,55886.37,Coimbatore,335318.22000000003
+1045,2026-05-07,Mouse,Accessories,2.0,662.11,Coimbatore,1324.22
+1046,2026-05-04,Notebook,Stationery,2.0,77.67,Madurai,155.34
+1047,2026-05-17,Headphones,Electronics,2.0,1836.45,Madurai,3672.9
+1048,2026-05-13,Laptop,Electronics,8.0,51757.72,Trichy,414061.76
+1049,2026-05-22,Water Bottle,Lifestyle,2.0,1236.44,Chennai,2472.88
+1050,2026-05-27,Water Bottle,Lifestyle,1.0,431.79,Trichy,431.79
+1051,2026-06-13,Water Bottle,Lifestyle,7.0,446.83,Karur,3127.81
+1052,2026-06-02,Water Bottle,Lifestyle,6.0,449.05,Chennai,2694.3
+1053,2026-06-07,Desk Lamp,Furniture,3.0,1597.92,Trichy,4793.76
+1054,2026-06-13,Desk Lamp,Furniture,5.0,1534.8,Madurai,7674.0
+1055,2026-06-06,Office Chair,Furniture,7.0,7889.8,Chennai,55228.6
+1056,2026-06-23,Notebook,Stationery,4.0,77.59,Madurai,310.36
+1057,2026-06-17,Keyboard,Accessories,2.0,1210.22,Chennai,2420.44
+1058,2026-06-04,Office Chair,Furniture,7.0,7790.83,Madurai,54535.81
+1059,2026-06-12,Keyboard,Accessories,7.0,1143.52,Coimbatore,8004.639999999999
+1060,2026-06-11,Mouse,Accessories,5.0,606.53,Chennai,3032.6499999999996
